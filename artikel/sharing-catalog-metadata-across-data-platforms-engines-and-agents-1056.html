@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharing catalog metadata across data platforms, engines, and agents</title>
+    <meta name="description" content="We’re excited to announce support for catalog labels – a new capability in the Apache Iceberg™ REST Catalog API that enables platforms, engines, and agents">
+    <meta name="keywords" content="sharing, catalog, metadata, across, data, platforms">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua79/artikel/sharing-catalog-metadata-across-data-platforms-engines-and-agents-1056.html">
+    <meta property="og:title" content="Sharing catalog metadata across data platforms, engines, and agents">
+    <meta property="og:description" content="We’re excited to announce support for catalog labels – a new capability in the Apache Iceberg™ REST Catalog API that enables platforms, engines, and agents">
+    <meta property="og:image" content="https://www.databricks.com/sites/default/files/2026-11/blog-og-Sharing-catalog-metadata-across-data-platforms-engines-and-agents.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua79/artikel/sharing-catalog-metadata-across-data-platforms-engines-and-agents-1056.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Sharing catalog metadata across data platforms, engines, and agents", "image": ["https://www.databricks.com/sites/default/files/2026-11/blog-og-Sharing-catalog-metadata-across-data-platforms-engines-and-agents.png"], "datePublished": "Tue, 11/24/2026 - 01:30", "dateModified": "2026-12-01T14:51:51.481312", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua79/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua79/artikel/sharing-catalog-metadata-across-data-platforms-engines-and-agents-1056.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua79/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua79/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Sharing catalog metadata across data platforms, engines, and agents", "item": "https://railfansday.github.io/artikelsemua79/artikel/sharing-catalog-metadata-across-data-platforms-engines-and-agents-1056.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Sharing catalog metadata across data platforms, engines, and agents?", "acceptedAnswer": {"@type": "Answer", "text": "We’re excited to announce support for catalog labels – a new capability in the Apache Iceberg™ REST Catalog API that enables platforms, engines, and agents to access context such as business purpose, ownership and data classifications maintained in Iceberg REST-compatible catalogs. This shared conte"}}, {"@type": "Question", "name": "What are the key details about Sharing catalog metadata across data platforms, engines, and agents?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that we believe that catalog metadata should be as open and portable as the data it describes. As enterprises bring more tools into their open lakehouse architectures, they need a common way to share the context that makes their data understandable, useful, and secure for all te"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="Tue, 11/24/2026 - 01:30">
+    <meta property="article:modified_time" content="2026-12-01T14:51:51.481312">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Sharing catalog metadata across data platforms, engines, and agents</h1>
+        <div class="meta-line">🌐 Source: <strong>Databricks</strong> &bull; 📅 Tue, 11/24 &bull; ⏱️ 3 min read (656 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>We’re excited to announce support for catalog labels – a new capability in the Apache Iceberg™ REST Catalog API that enables platforms, engines, and agents to access context such as business purpose, ownership and data classifications maintained in Iceberg REST-compatible catalogs.</li><li style='margin-bottom:6px;'>It has been revealed that we believe that catalog metadata should be as open and portable as the data it describes.</li><li style='margin-bottom:6px;'>It has been revealed that today, that context often remains siloed in the source catalog.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1056"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1056"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1056"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Sharing catalog metadata across data platforms, engines, and agents" loading="lazy" src="https://www.databricks.com/sites/default/files/2026-11/blog-og-Sharing-catalog-metadata-across-data-platforms-engines-and-agents.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1056">We’re excited to announce support for catalog labels – a new capability in the Apache Iceberg™ REST Catalog API that enables platforms, engines, and agents to access context such as business purpose, ownership and data classifications maintained in Iceberg REST-compatible catalogs. This shared context supports discovery, governance, and agentic workflows across the data and AI ecosystem.</p>
+<p>It has been revealed that we believe that catalog metadata should be as open and portable as the data it describes. As enterprises bring more tools into their open lakehouse architectures, they need a common way to share the context that makes their data understandable, useful, and secure for all teams, regardless of what tools they use.</p>
+<p>It has been revealed that today, that context often remains siloed in the source catalog. Data and AI teams must recreate classifications across platforms, maintain custom metadata synchronization pipelines, or work with agents that lack complete context.</p>
+<p>Recent findings suggest that databricks is joined by Google Cloud, Salesforce, ClickHouse, Atlan, Collibra, DataHub, Immuta, Trust3 AI, PhoenixAI, and Datastrato in advancing this shared vision of metadata interoperability. Catalog labels offer a path toward that vision, making catalog context portable while allowing each platform to retain its own capabilities and controls.</p>
+<p>Recent findings suggest that databricks worked with the Apache Iceberg community to add an optional labels field to the Iceberg REST LoadTable response. This gives catalogs a standard way to expose table- and column-level context to other platforms, tools, and agents.</p>
+<p>According to recent reports, labels are string key-value pairs that can describe business ownership, intended use, sensitivity or other catalog-maintained context. The standard defines a common format for sharing this metadata without prescribing its vocabulary or interpretation, giving each platform the flexibility to build on it in its own way.</p>
+<p>Consider a table named support_cases.</p>
+<p>An authorized data steward assigns domain=customer_support and the Databricks system tag system.certification_status=certified to the table, and content_type=support_case_summary to the issue_summary column.</p>
+<p>A catalog exposing these tags could include the following in its Iceberg REST LoadTable response:.</p>
+<p>This example reveals only the labels portion of the response.</p>
+<p id="sec-mid-1056">A downstream platform can then use these labels to make the table more useful:.</p>
+<p>For example, PyIceberg has added support for accessing catalog labels in Python. In the next 0.13 release, applications will be able to inspect the table- and column-level labels from the same support_cases table:.</p>
+<p>These labels make the catalog’s metadata available directly to Python applications, including data-discovery tools and agents.</p>
+<p>Unity Catalog exposes its table- and column-level tags through catalog labels with Tag Exchange. Tag Exchange is a step toward our broader vision of open governance: context maintained in one system should be usable across every platform, engine, and AI agent working with the data.</p>
+<p>Industry observers note that by exposing Unity Catalog’s table- and column-level tags, Tag Exchange lets enterprises reuse classifications and business context for discovery, agent workflows, and access policies. Each tool has the freedom to decide how to interpret and use that context.</p>
+<p>Databricks is excited to join our partners in advancing catalog labels to make catalog metadata open and accessible.</p>
+<p>Together, we’re in support of an open interface that gives AI agents and data platforms shared context for discovering data, understanding it, and keeping it governed.</p>
+<p>Sources indicate that tag Exchange is available in Beta today, exposing Unity Catalog’s table- and column-level tags through catalog labels. To get started, enable “Tag Exchange via Iceberg REST Catalog” in the Databricks Previews portal.</p>
+<p>Catalog labels are string key-value pairs that share table- and column-level context through the Apache Iceberg REST Catalog API. They can describe business ownership, intended use, sensitivity, and other metadata, helping platforms, tools, and agents understand the data they access.</p>
+<p id="sec-end-1056">Databricks supports catalog labels through Tag Exchange, which exposes Unity Catalog’s table- and column-level tags through the Apache Iceberg REST Catalog API. External platforms, tools, and agents can use this context for discovery, classification, and locally defined access policies.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="ai-data-center-boom-strains-construction-labor-across-the-us-1163.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">AI data center boom strains construction labor across the U.S.</a></li><li><a href="how-to-protect-human-judgment-as-ai-agents-handle-more-tasks-1449.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How To Protect Human Judgment As AI Agents Handle More Tasks</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-euro-zone-inflation-eases-from-three-year-high-but-ra-1057.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1057. Tech Report: Euro zone inflation eases from three-year </a></div>
+        <div><a href="stuck-how-a-frozen-housing-market-is-hitting-buyers-sellers-and-t-1055.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1055. Stuck: How a frozen housing market is hitting buyers, s &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="ai-data-center-boom-strains-construction-labor-across-the-us-1163.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1163. AI data center boom strains construction labor across the U.S.
+        </a>
+        
+        <a href="how-to-protect-human-judgment-as-ai-agents-handle-more-tasks-1449.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1449. How To Protect Human Judgment As AI Agents Handle More Tasks
+        </a>
+        
+        <a href="using-data-to-guide-smarter-b2b-marketing-budget-decisions-1446.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1446. Using Data To Guide Smarter B2B Marketing Budget Decisions
+        </a>
+        
+        <a href="tech-report-ai-agents-are-distributed-systems-not-digital-employe-1380.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1380. Tech Report: ​AI Agents Are Distributed Systems, Not Digital Employees
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-pr-roi-formula-your-cfo-needs-from-you-1458.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1458. The PR ROI Formula Your CFO Needs From You</a></li><li style="margin-bottom:5px;"><a href="the-cost-of-a-bad-partner-is-bigger-than-the-cost-of-switching-1457.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1457. The Cost Of A Bad Partner Is Bigger Than The Cost Of Switching ​</a></li><li style="margin-bottom:5px;"><a href="17-ways-to-use-social-media-to-boost-employee-morale-and-connecti-1456.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1456. 17 Ways To Use Social Media To Boost Employee Morale And Connection</a></li><li style="margin-bottom:5px;"><a href="how-to-make-better-decisions-when-marketing-metrics-dont-line-up-1455.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1455. How To Make Better Decisions When Marketing Metrics Don’t Line Up</a></li><li style="margin-bottom:5px;"><a href="breaking-solving-the-predictability-gap-lessons-in-cpg-innovation-1454.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1454. Breaking: Solving The Predictability Gap: Lessons In CPG Innovation And Consumer Trust</a></li><li style="margin-bottom:5px;"><a href="the-ai-layoff-trap-is-bigger-than-job-loss-1453.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1453. ​The AI Layoff Trap Is Bigger Than Job Loss</a></li><li style="margin-bottom:5px;"><a href="disposable-software-is-marketings-upcoming-razors-and-blades-stra-1452.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1452. Disposable Software Is Marketing’s Upcoming Razors-And-Blades Strategy</a></li><li style="margin-bottom:5px;"><a href="engagement-is-the-wrong-metric-for-personal-ai-1451.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1451. Engagement Is The Wrong Metric For Personal AI</a></li><li style="margin-bottom:5px;"><a href="crisis-ready-hr-how-to-build-continuity-in-the-face-of-the-next-m-1450.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1450. Crisis-Ready HR: How To Build Continuity In The Face Of The Next Major Disruption</a></li><li style="margin-bottom:5px;"><a href="how-to-protect-human-judgment-as-ai-agents-handle-more-tasks-1449.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1449. How To Protect Human Judgment As AI Agents Handle More Tasks</a></li><li style="margin-bottom:5px;"><a href="14-ways-to-turn-ai-memory-into-a-marketing-competitive-advantage-1448.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1448. 14 Ways To Turn AI Memory Into A Marketing Competitive Advantage</a></li><li style="margin-bottom:5px;"><a href="breaking-ai-should-help-leaders-lead-not-replace-the-conversation-1447.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1447. Breaking: AI Should Help Leaders Lead, Not Replace The Conversations That Matter</a></li></ul>
+    </div>
+    
+    </div>
+</body>
+</html>

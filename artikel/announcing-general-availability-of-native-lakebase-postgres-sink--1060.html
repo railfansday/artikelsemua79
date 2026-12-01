@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming</title>
+    <meta name="description" content="Sources indicate that today, we are announcing the general availability of the native Lakebase sink for Apache Spark™ Structured Streaming, a connector tha">
+    <meta name="keywords" content="announcing, general, availability, native, lakebase, postgres">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua79/artikel/announcing-general-availability-of-native-lakebase-postgres-sink--1060.html">
+    <meta property="og:title" content="Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming">
+    <meta property="og:description" content="Sources indicate that today, we are announcing the general availability of the native Lakebase sink for Apache Spark™ Structured Streaming, a connector tha">
+    <meta property="og:image" content="https://www.databricks.com/sites/default/files/2026-11/lakebase-sink-optB-pipeline-2400x1256.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua79/artikel/announcing-general-availability-of-native-lakebase-postgres-sink--1060.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming", "image": ["https://www.databricks.com/sites/default/files/2026-11/lakebase-sink-optB-pipeline-2400x1256.png"], "datePublished": "Mon, 11/23/2026 - 16:32", "dateModified": "2026-12-01T14:51:51.870832", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua79/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua79/artikel/announcing-general-availability-of-native-lakebase-postgres-sink--1060.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua79/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua79/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming", "item": "https://railfansday.github.io/artikelsemua79/artikel/announcing-general-availability-of-native-lakebase-postgres-sink--1060.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Announcing General Availability of native Lakebase Postgres sink for Spark Struc?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that today, we are announcing the general availability of the native Lakebase sink for Apache Spark™ Structured Streaming, a connector that writes computed results directly to Lakebase and handles all of that for you. The same connector works in both micro-batch and Real-Time Mode. "}}, {"@type": "Question", "name": "What are the key details about Announcing General Availability of native Lakebase Postgres sink for Spark Struc?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that A foreach writer has to do a lot at once: batch writes for throughput, a bounded queue for backpressure, pool connections and refresh OAuth tokens, retry transient failures with backoff, deduplicate within a batch. It also has to implement upsert semantics correctly, inc"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="Mon, 11/23/2026 - 16:32">
+    <meta property="article:modified_time" content="2026-12-01T14:51:51.870832">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming</h1>
+        <div class="meta-line">🌐 Source: <strong>Databricks</strong> &bull; 📅 Mon, 11/23 &bull; ⏱️ 6 min read (1171 words, 📚 Deep Dive, 🟢 Easy)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that today, we are announcing the general availability of the native Lakebase sink for Apache Spark™ Structured Streaming, a connector that writes computed results directly to Lakebase and handles all of that for you.</li><li style='margin-bottom:6px;'>Industry observers note that A foreach writer has to do a lot at once: batch writes for throughput, a bounded queue for backpressure, pool connections and refresh OAuth tokens, retry transient failures with backoff, deduplicate within a batch.</li><li style='margin-bottom:6px;'>According to recent reports, even for an experienced developer, writing and tuning all of this is weeks of work, and it does not end there.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1060"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1060"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1060"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming" loading="lazy" src="https://www.databricks.com/sites/default/files/2026-11/lakebase-sink-optB-pipeline-2400x1256.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1060">Sources indicate that today, we are announcing the general availability of the native Lakebase sink for Apache Spark™ Structured Streaming, a connector that writes computed results directly to Lakebase and handles all of that for you. The same connector works in both micro-batch and Real-Time Mode. We show it on a feature pipeline that ingests watch and like events from a video streaming platform, computes each user's recent activity, and upserts one feature row per user into Lakebase in hundreds of milliseconds. You get that performance without building or maintaining the connector yourself.</p>
+<p>Industry observers note that A foreach writer has to do a lot at once: batch writes for throughput, a bounded queue for backpressure, pool connections and refresh OAuth tokens, retry transient failures with backoff, deduplicate within a batch. It also has to implement upsert semantics correctly, including keeping the greatest timestamp or updating a column only when an incoming event has a newer ordering value.</p>
+<p>According to recent reports, even for an experienced developer, writing and tuning all of this is weeks of work, and it does not end there. The connector turns into something you maintain, fixing throughput regressions, credential refresh, and keeping the code current with the latest versions. For a sense of what that looks like in practice, see this reference implementation.</p>
+<p>Sources indicate that the native sink takes care of it. You wire up a Lakebase write in minutes with a single writeStream call, and spend no time on performance, tuning, or maintaining the connector. You get:.</p>
+<p>Industry observers note that A video streaming provider wants to recommend videos to its viewers. A recommendation model needs what owners watched most recently. So for each user we compute the last 6 videos they watched and the last 3 they liked. We store that as one row per user in Lakebase. At inference time, the recommendation model looks up that row by user_id to rank what to show next.</p>
+<p>Industry observers note that A feature is an input the model uses to make a prediction. Here, the features are each user's recent activity, computed from a stream of events. Each event has a user_id and a video_id and an event type (WATCH/LIKE). For each user we keep their recent watches and likes as one row, keyed by user_id. Every newly introduced event for a user_id updates that row in place.</p>
+<p>Writing to Lakebase is a single writeStream call. How you point it at Lakebase depends on whether the target table is registered in Unity Catalog.</p>
+<p>Industry observers note that if the Lakebase table is registered in Unity Catalog, write with .toTable() using the fully qualified catalog.schema.table. The connector manages credentials as the running user or service principal, and creates the table if it doesn't exist:.</p>
+<p>If the Lakebase table isn't registered in Unity Catalog, write to the Lakebase endpoint directly with format("postgresql") (see Lakebase tables not registered with Unity Catalog). The same format("postgresql") path also supports writing to external PostgreSQL databases (e.g. Amazon RDS or self-hosted) via a Unity Catalog connection (DBR 19+, Public Preview).</p>
+<p>Industry observers note that the sink writes the features into Lakebase within 100-200 milliseconds of being produced, with no offline-to-online sync in between. Applications and models can query them in single-digit milliseconds. This supports two patterns:.</p>
+<p>For a deeper look at the implementation, see the companion repo, a self-serve example you can run end-to-end.</p>
+<p>We ran the pipeline at a sustained input rate of ~20K events/sec against 5 million active owners, each accumulating watch and like history. The cluster used was a 40-core classic compute (DBR 18 LTS) writing to an 8-CU Lakebase project with 5-minute RTM checkpoint intervals.</p>
+<p>It has been revealed that every event is an upsert that overwrites that user's existing feature row in Lakebase. As state builds up, the sink is continuously upserting against a table with millions of existing rows, finding and replacing the row for each user_id on every event. This is the workload pattern that breaks custom foreach writers at scale.</p>
+<p>End-to-end latency is measured from the Kafka input timestamp to the row landing in Lakebase.</p>
+<p>20k Events per sec (1 hour sustained).</p>
+<p>Active user (state cardinality).</p>
+<p id="sec-mid-1060">In a recent development, note: This illustrative example uses synthetic data replayed into Kafka. The test ran for 60 minutes, achieving ~20K EPS and 63.5 million upserts.</p>
+<p>These latencies are specific to this setup. Your numbers will differ with input rate, the amount of state you keep, RTM cluster size, and Lakebase size. Size both the cluster and Lakebase to sustain the throughput you need. The sink also lets you tune how it batches writes using batchinterval and batchsize. See performance tuning.</p>
+<p>Industry observers note that at this throughput on an 8-CU project, pg_stat_statements shows 63.5 million upserts averaging ~0.015 milliseconds per statement. Lakebase had headroom to spare. For a deeper look at how Lakebase achieves this, see the blog, How Lakebase Architecture Delivers 5x Faster Postgres Writes.</p>
+<p>With Real-Time Mode computing features as events arrive and the native Lakebase sink enabling writes directly to a serving-ready OLTP database, together they unblock real-time feature computation and ingestion in one streaming pipeline.</p>
+<p>Industry observers note that the native sink gives you a first-class experience when writing to Lakebase, using the same writeStream API you already know. We indicated it on a recommendation feature pipeline, but the same pattern works wherever a streaming pipeline needs to write computed results to a database for immediate serving.</p>
+<p>The native Lakebase sink for Spark Structured Streaming is now Generally Available.</p>
+<p>What is the native Lakebase sink for Spark Structured Streaming?</p>
+<p>It has been revealed that it’s a Structured Streaming connector that writes computed results directly to Lakebase. It handles batching, retries, connection pooling, deduplication, upserts, and workspace-managed authentication, so you don’t build a custom foreach writer. The same connector works in both micro-batch and Real-Time Mode.</p>
+<p>Is the native Lakebase sink generally available?</p>
+<p>Yes. The native Lakebase sink for Spark Structured Streaming is now generally available on Databricks Runtime 18 LTS and above. The RealTime and ProcessingTime triggers run on classic compute; on serverless, use Trigger.AvailableNow. It isn’t supported in Apache Spark™ Declarative Pipelines.</p>
+<p>How do I write to Lakebase with the sink?</p>
+<p>Recent findings suggest that for a Lakebase table registered in Unity Catalog, use .toTable() with the fully qualified catalog.schema.table; the connector manages credentials and creates the table if it doesn’t exist. For an unregistered table, use format("postgresql") with the Lakebase endpoint and dbtable.</p>
+<p>Does the sink support upserts and custom merge logic?</p>
+<p>Yes. Declare an upsertkey and the sink maintains one row per key. Merge strategies (DBR 19+) control how non-key columns enhancement on conflict, such as keeping the latest non-null value or the value from the newest event, with no hand-written ON CONFLICT SQL.</p>
+<p>What use cases is the native Lakebase sink built for?</p>
+<p id="sec-end-1060">Sources indicate that the native Lakebase sink is built for operational dashboards, app databases, and low-latency feature stores.. Examples include real-time feature computation for recommendations and personalization, and fraud detection.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="the-tech-download-will-jensen-huangs-return-be-the-spark-the-shak-1182.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?</a></li><li><a href="industry-news-rethinking-read-replicas-for-the-lakebase-architect-1049.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Rethinking read replicas for the lakebase architecture</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="dynatrace-expands-collaboration-with-google-cloud-to-bring-ai-obs-1061.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1061. Dynatrace expands collaboration with Google Cloud to br</a></div>
+        <div><a href="gen-z-is-more-likely-to-bet-on-sports-than-invest-poll-finds-1059.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1059. Gen Z is more likely to bet on sports than invest, poll &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="when-to-choose-industry-specific-ai-over-general-purpose-ai-1357.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1357. When To Choose Industry-Specific AI Over General-Purpose AI
+        </a>
+        
+        <a href="the-tech-download-will-jensen-huangs-return-be-the-spark-the-shak-1182.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1182. The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?
+        </a>
+        
+        <a href="industry-news-rethinking-read-replicas-for-the-lakebase-architect-1049.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1049. Industry News: Rethinking read replicas for the lakebase architecture
+        </a>
+        
+        <a href="product-manager-postgres-at-supabase-962.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #962. Product Manager - Postgres at Supabase
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-pr-roi-formula-your-cfo-needs-from-you-1458.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1458. The PR ROI Formula Your CFO Needs From You</a></li><li style="margin-bottom:5px;"><a href="the-cost-of-a-bad-partner-is-bigger-than-the-cost-of-switching-1457.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1457. The Cost Of A Bad Partner Is Bigger Than The Cost Of Switching ​</a></li><li style="margin-bottom:5px;"><a href="17-ways-to-use-social-media-to-boost-employee-morale-and-connecti-1456.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1456. 17 Ways To Use Social Media To Boost Employee Morale And Connection</a></li><li style="margin-bottom:5px;"><a href="how-to-make-better-decisions-when-marketing-metrics-dont-line-up-1455.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1455. How To Make Better Decisions When Marketing Metrics Don’t Line Up</a></li><li style="margin-bottom:5px;"><a href="breaking-solving-the-predictability-gap-lessons-in-cpg-innovation-1454.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1454. Breaking: Solving The Predictability Gap: Lessons In CPG Innovation And Consumer Trust</a></li><li style="margin-bottom:5px;"><a href="the-ai-layoff-trap-is-bigger-than-job-loss-1453.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1453. ​The AI Layoff Trap Is Bigger Than Job Loss</a></li><li style="margin-bottom:5px;"><a href="disposable-software-is-marketings-upcoming-razors-and-blades-stra-1452.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1452. Disposable Software Is Marketing’s Upcoming Razors-And-Blades Strategy</a></li><li style="margin-bottom:5px;"><a href="engagement-is-the-wrong-metric-for-personal-ai-1451.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1451. Engagement Is The Wrong Metric For Personal AI</a></li><li style="margin-bottom:5px;"><a href="crisis-ready-hr-how-to-build-continuity-in-the-face-of-the-next-m-1450.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1450. Crisis-Ready HR: How To Build Continuity In The Face Of The Next Major Disruption</a></li><li style="margin-bottom:5px;"><a href="how-to-protect-human-judgment-as-ai-agents-handle-more-tasks-1449.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1449. How To Protect Human Judgment As AI Agents Handle More Tasks</a></li><li style="margin-bottom:5px;"><a href="14-ways-to-turn-ai-memory-into-a-marketing-competitive-advantage-1448.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1448. 14 Ways To Turn AI Memory Into A Marketing Competitive Advantage</a></li><li style="margin-bottom:5px;"><a href="breaking-ai-should-help-leaders-lead-not-replace-the-conversation-1447.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1447. Breaking: AI Should Help Leaders Lead, Not Replace The Conversations That Matter</a></li></ul>
+    </div>
+    
+    </div>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Diagnosing serverless job performance: A practitioner's guide to query performance insights</title>
+    <meta name="description" content="In a recent development, when a job slows down, you have many places to start investigating and no obvious order to do it in. Query metrics, the code, the ">
+    <meta name="keywords" content="tech, diagnosing, serverless, performance, practitioner, guide">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua79/artikel/tech-report-diagnosing-serverless-job-performance-a-practitioners-1045.html">
+    <meta property="og:title" content="Tech Report: Diagnosing serverless job performance: A practitioner's guide to query performance insights">
+    <meta property="og:description" content="In a recent development, when a job slows down, you have many places to start investigating and no obvious order to do it in. Query metrics, the code, the ">
+    <meta property="og:image" content="https://www.databricks.com/sites/default/files/2026-11/2026-11-Blog-Diagnosing-serverless-job-performance-A-practitioner-s-guide-to-query-performance-insights-OG-1200x628-2x.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua79/artikel/tech-report-diagnosing-serverless-job-performance-a-practitioners-1045.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Diagnosing serverless job performance: A practitioner's guide to query performance insights", "image": ["https://www.databricks.com/sites/default/files/2026-11/2026-11-Blog-Diagnosing-serverless-job-performance-A-practitioner-s-guide-to-query-performance-insights-OG-1200x628-2x.png"], "datePublished": "Mon, 11/30/2026 - 07:22", "dateModified": "2026-12-01T14:51:50.421434", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua79/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua79/artikel/tech-report-diagnosing-serverless-job-performance-a-practitioners-1045.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua79/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua79/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Diagnosing serverless job performance: A practitioner's guide to query performance insights", "item": "https://railfansday.github.io/artikelsemua79/artikel/tech-report-diagnosing-serverless-job-performance-a-practitioners-1045.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Diagnosing serverless job performance: A practitioner's guide to qu?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, when a job slows down, you have many places to start investigating and no obvious order to do it in. Query metrics, the code, the input data layout: each one can eat an afternoon, and you often don’t know if you’re looking in the right place until you’ve already spent the ti"}}, {"@type": "Question", "name": "What are the key details about Tech Report: Diagnosing serverless job performance: A practitioner's guide to qu?", "acceptedAnswer": {"@type": "Answer", "text": "Such performance investigations have just gotten significantly easier. Query performance insights, now generally available, automatically flags queries with optimization potential and recommends how to fix them, for any query in your query history, whether it came from a job or an interactive sessio"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="Mon, 11/30/2026 - 07:22">
+    <meta property="article:modified_time" content="2026-12-01T14:51:50.421434">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Diagnosing serverless job performance: A practitioner's guide to query performance insights</h1>
+        <div class="meta-line">🌐 Source: <strong>Databricks</strong> &bull; 📅 Mon, 11/30 &bull; ⏱️ 9 min read (1770 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, when a job slows down, you have many places to start investigating and no obvious order to do it in.</li><li style='margin-bottom:6px;'>Such performance investigations have just gotten significantly easier.</li><li style='margin-bottom:6px;'>This blog post walks through how to leverage this upcoming capabilities and features for some common performance troubleshooting scenarios:.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1045"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1045"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1045"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Diagnosing serverless job performance: A practitioner's guide to query performance insights" loading="lazy" src="https://www.databricks.com/sites/default/files/2026-11/2026-11-Blog-Diagnosing-serverless-job-performance-A-practitioner-s-guide-to-query-performance-insights-OG-1200x628-2x.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1045">In a recent development, when a job slows down, you have many places to start investigating and no obvious order to do it in. Query metrics, the code, the input data layout: each one can eat an afternoon, and you often don’t know if you’re looking in the right place until you’ve already spent the time digging in. Finding the bottleneck shouldn’t require you going in blind.</p>
+<p>Such performance investigations have just gotten significantly easier. Query performance insights, now generally available, automatically flags queries with optimization potential and recommends how to fix them, for any query in your query history, whether it came from a job or an interactive session. And they also roll up to the Jobs UI which includes the following improvements:.</p>
+<p>This blog post walks through how to leverage this upcoming capabilities and features for some common performance troubleshooting scenarios:.</p>
+<p>Industry observers note that throughout this blog we follow a retail analytics job built on an orders table. We will start with a simple scenario – aggregating orders to calculate daily revenue broken out by status. From there the pipeline grows: we join orders to a region_promotions table to apply promotional discounts, then bring in a shipments table to track fulfillments, and finally compute a per-customer sequence number across each customer's orders. Each step reflects a common way real pipelines expand over time, adding joins, enrichments, and window functions as more questions get asked of the same core data.</p>
+<p>Before we start optimizing queries, let’s confirm that the source of the slowness is actually caused by the job execution and not spent in other statuses which would require different optimizations.</p>
+<p>In a recent development, let’s verify this for the below example using the execution breakdown. To open the execution breakdown hover over the duration from the sidebar of your job or task run. :.</p>
+<p>According to recent reports, here we observe that we had a task run that took a total duration of 41 seconds, but 19 of those were spent installing libraries and only 16 seconds were spent on running actual execution. In this case, optimizing the query performance would not help much to improve the overall runtime.</p>
+<p>Recent findings suggest that if 41 seconds is too much, you could optimize the library installation time by reducing the number of packages needed or use a workspace base environment. Learn more about optimizing different statuses and how to optimize them in our documentation.</p>
+<p>In a recent development, let’s take a look at the different scenarios. Scenario 1 will be more detailed to showcase how to navigate across the UI to access the information but the same patterns also apply to scenarios 2-4.</p>
+<p>Industry observers note that you have a slow running job that calculates the daily revenue for your business, broken out by order status. Now you want to find out why this is the case. You already confirmed that the running time is the bottleneck.</p>
+<p>Opening the job run lands you in the Timeline tab.</p>
+<p>Here you can see the two tasks in the job and the revenue one is showing a lightbulb that indicates that queries in this task contain performance insights.</p>
+<p>Clicking it will expand that task to show the multiple queries inside and allow you to see the specific one with the insight.</p>
+<p>If you click on the lightbulb icon next to the query, it will open up the Query Profile sidebar and show you the insight and associated recommendations.</p>
+<p>You can then optimize with a click of the button, which can be done on the notebook cell level (by clicking the optimize button there) or from the Query Profile sidebar. The “Optimize” button in the metrics section will optimize across all queries in the task or job and help you prioritize the ones with the biggest estimated impact.</p>
+<p>After clicking on “Optimize” Genie Code suggests adding a filter on the order_ts column, on which the table is clustered.</p>
+<p>Looking closer at the Query Profile sidebar, you see additional metrics at the bottom.</p>
+<p>In a recent development, here you see that no files were pruned. That means that ALL of the files were read and none were skipped. Pruned files represent data we skipped instead of reading, which speeds up the query.</p>
+<p>In a recent development, clicking “View all” next to the “Optimize query” button on the recommendation (see the screenshot above) will give you more info. You can expand the text of the insight and click recommendations on the operator in the graph itself. If you expand the recommendations on the right side, you can also click “Highlight metrics”, which will put a box around the relevant metrics for this insight.</p>
+<p>You realize that the query is reading data from orders going back to the beginning of history. What you were really interested in is the revenue breakdown by status on recent orders. Since the table is clustered by order_ts, filtering on this field helps with file pruning and makes it more efficient.</p>
+<p>The updated query only filters on the recent month.</p>
+<p>Running the improved version brought the time down from 2m15s to 16s.Here you can see that we now pruned files as expected.</p>
+<p>Now you have expanded your existing job and the data now includes also “promotions” associated with the “orders”, so you have to join those two tables.</p>
+<p>After drilling into the jobs UI you identify the “offending” query to be the following one that was added to your job.</p>
+<p id="sec-mid-1045">Drilling down into the query metrics you can see that joining these two tables with 778k and 1k rows respectively results in a table with 155 million rows! Our output exploded unexpectedly.</p>
+<p>Optimizing it with Genie Code suggests filtering the input data or adding another join key we could use to tighten the output. Looking at the tables, you see there’s actually a promo_code column on both tables so you add it.</p>
+<p>Adding that key to the join and rerunning the query, brings our rows written down by a factor of 10.</p>
+<p>Next, assume you now also have added a shipments table that needs to be joined to the orders table to get fulfillments.</p>
+<p>Again, drilling into the jobs UI and opening the query with performance insights tells you the following query should be optimized due to data spill.</p>
+<p>Drilling into the metrics you can see that the data is so large, that some of it is spilling to disk as part of the shuffle in the join.</p>
+<p>Using “Optimize” Genie Code helps to identify that each of those tables actually contains a large column that is making up the majority of the data size. These columns were actually not needed and can be removed, which changed the query to the following.</p>
+<p>Rerunning with the optimized query reduced the runtime down to ¼ of the original.</p>
+<p>Finally, let’s say we are trying to query the orders table with a sequence number attached to each order for each customer.</p>
+<p>Sources indicate that the job has a query performance insight that data skew on Shuffle is causing a longer than expected execution. The offending query is the following:.</p>
+<p>Genie identifies the glitch – when you partition the data by customer_id for the row_number() function, it’s running into data skew on that column.</p>
+<p>Getting counts by customer_id shows that the 0 customer_id has a lot more rows than the rest. The customer_id=0 rows represent orders that could not be assigned to a customer, so it doesn’t make sense to try to sequence-orders-within-customer for them. The new query just sets the sequence for them to NULL.</p>
+<p>This reduced the runtime to ⅛ of the original.</p>
+<p>It has been revealed that and that’s it! Query performance insights helped us improve job performance for the four different scenarios without having to manually identify the best course of action. Instead, it proposes the optimized code with a click of a button using Genie Code.</p>
+<p>It has been revealed that 1. What are Query Performance Insights?</p>
+<p>Query Performance Insights are automated recommendations that flag queries with optimization potential and suggest how to fix them. Databricks surfaces them directly in the UI (as red lightbulb icons), so you can spot a problematic query without digging through low-level metrics yourself. Query Performance Insights are now generally available (GA).</p>
+<p>It has been revealed that 2. Do they only work for jobs, or for interactive queries too?</p>
+<p>Industry observers note that query Performance Insights work for any query in your query history which has a query profile, whether it came from a job or an interactive session. In addition, the insights and query metrics now roll up into the Jobs UI, so you can see at the job and task level which queries are worth optimizing.</p>
+<p>3. What does the "Optimize" button actually do?</p>
+<p>It has been revealed that it hands the flagged query to Genie Code, which proposes a concrete fix directly on the asset, for example updating the code in your notebook for you to review, as long as you have permissions to edit the underlying asset. Used from the job run, it prioritizes the insights for the given job that are estimated to deliver the biggest performance improvement for the job, so you can start with the highest-impact changes.</p>
+<p>Industry observers note that 4. What kinds of performance problems can it help with?</p>
+<p>According to recent reports, the blog walks through four common scenarios: reading too much data, an inefficient query shape, data spilling to disk, and data skew. More broadly, the insights span query optimization, data layout, and compute and resource complications. They also highlight accelerations Databricks has already applied on your behalf. For the detailed definitions take a look at the official documentation.</p>
+<p>Industry observers note that 5. How does this compare to the Spark UI?</p>
+<p>The query profile replaces the Spark UI in serverless, providing easy to understand visualizations of the query execution and in depth query metrics. Query profile and performance insights focuses on what matters and provides the information you need to understand query performance without having to dig through the entire execution. Common troubleshooting scenarios like detecting data skew or disk spill, covered in this blog, are automatically detected and flagged in the UI as query performance insights. Since serverless compute manages infrastructure for you, the focus is on the queries themselves.</p>
+<p id="sec-end-1045">It has been revealed that try these new capabilities out on your own jobs! Open a recent run of a serverless job and look for the red lightbulbs, then let Genie Code propose the fix and apply it with one click. To go deeper, explore the documentation:.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-smarter-cooling-stronger-reliability-advancing-wind-t-696.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Smarter Cooling, Stronger Reliability: Advancing Wind Turbine Gearbox Performance</a></li><li><a href="tech-report-smithsonian-science-education-center-with-support-of--509.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Smithsonian Science Education Center With Support of the World Health Organization Rolls out New COVID-19 Guide for Youth</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-generative-ai-monitoring-what-to-track-once-llms-ar-1046.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1046. Latest Update: Generative AI Monitoring: What to Track </a></div>
+        <div><a href="extremes-potential-sale-reawakens-the-dojs-networking-fears-1044.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1044. Extreme’s Potential Sale Reawakens The DOJ’s Networking &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-unify-crowdstrike-falcon-security-context-with-dynatr-1026.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1026. Tech Report: Unify CrowdStrike Falcon security context with Dynatrace runtime insights for faster incident resolution
+        </a>
+        
+        <a href="tech-report-smarter-cooling-stronger-reliability-advancing-wind-t-696.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #696. Tech Report: Smarter Cooling, Stronger Reliability: Advancing Wind Turbine Gearbox Performance
+        </a>
+        
+        <a href="tech-report-smithsonian-science-education-center-with-support-of--509.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #509. Tech Report: Smithsonian Science Education Center With Support of the World Health Organization Rolls out New COVID-19 Guide for Youth
+        </a>
+        
+        <a href="the-ai-layoff-trap-is-bigger-than-job-loss-1453.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1453. ​The AI Layoff Trap Is Bigger Than Job Loss
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="the-pr-roi-formula-your-cfo-needs-from-you-1458.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1458. The PR ROI Formula Your CFO Needs From You</a></li><li style="margin-bottom:5px;"><a href="the-cost-of-a-bad-partner-is-bigger-than-the-cost-of-switching-1457.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1457. The Cost Of A Bad Partner Is Bigger Than The Cost Of Switching ​</a></li><li style="margin-bottom:5px;"><a href="17-ways-to-use-social-media-to-boost-employee-morale-and-connecti-1456.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1456. 17 Ways To Use Social Media To Boost Employee Morale And Connection</a></li><li style="margin-bottom:5px;"><a href="how-to-make-better-decisions-when-marketing-metrics-dont-line-up-1455.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1455. How To Make Better Decisions When Marketing Metrics Don’t Line Up</a></li><li style="margin-bottom:5px;"><a href="breaking-solving-the-predictability-gap-lessons-in-cpg-innovation-1454.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1454. Breaking: Solving The Predictability Gap: Lessons In CPG Innovation And Consumer Trust</a></li><li style="margin-bottom:5px;"><a href="the-ai-layoff-trap-is-bigger-than-job-loss-1453.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1453. ​The AI Layoff Trap Is Bigger Than Job Loss</a></li><li style="margin-bottom:5px;"><a href="disposable-software-is-marketings-upcoming-razors-and-blades-stra-1452.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1452. Disposable Software Is Marketing’s Upcoming Razors-And-Blades Strategy</a></li><li style="margin-bottom:5px;"><a href="engagement-is-the-wrong-metric-for-personal-ai-1451.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1451. Engagement Is The Wrong Metric For Personal AI</a></li><li style="margin-bottom:5px;"><a href="crisis-ready-hr-how-to-build-continuity-in-the-face-of-the-next-m-1450.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1450. Crisis-Ready HR: How To Build Continuity In The Face Of The Next Major Disruption</a></li><li style="margin-bottom:5px;"><a href="how-to-protect-human-judgment-as-ai-agents-handle-more-tasks-1449.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1449. How To Protect Human Judgment As AI Agents Handle More Tasks</a></li><li style="margin-bottom:5px;"><a href="14-ways-to-turn-ai-memory-into-a-marketing-competitive-advantage-1448.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1448. 14 Ways To Turn AI Memory Into A Marketing Competitive Advantage</a></li><li style="margin-bottom:5px;"><a href="breaking-ai-should-help-leaders-lead-not-replace-the-conversation-1447.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1447. Breaking: AI Should Help Leaders Lead, Not Replace The Conversations That Matter</a></li></ul>
+    </div>
+    
+    </div>
+</body>
+</html>
