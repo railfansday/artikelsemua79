@@ -5,331 +5,331 @@
   "feed_url": "https://railfansday.github.io/artikelsemua79/feed.json",
   "items": [
     {
-      "id": "1866",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/automation-theater-when-ai-adoption-looks-good-and-work-gets-wors-1866.html",
-      "title": "Automation Theater: When AI Adoption Looks Good And Work Gets Worse",
-      "content_text": "Venkatesh Sankaran is the Founder & CEO of Saguna Consulting Services, turning AI, cloud & digital transformation into business outcomes. Recent findings suggest that ​Some years ago, I was asked to review a rollout that, on paper, had gone beautifully. The steering committee loved it. Login numbers were near perfect. Training completion was high.​. Then I spent a morning with the people who used it.​. In a recent development, one analyst had printed the newly introduced system’s screens and was",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/69446000067ce300451d2f14/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T15:15:00",
+      "id": "2328",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/when-people-fix-ais-mistakes-does-the-organization-learn-2328.html",
+      "title": "When People Fix AI’s Mistakes, Does The Organization Learn?",
+      "content_text": "Mani Padisetti, Founder, Almost Magic Tech Lab. Recent findings suggest that ​Consider a customer service employee reviewing an AI-generated reply. It is fluent, reassuring and wrong about the customer’s entitlement. She checks the policy, corrects the answer and sends it. The customer receives the right information. The case closes. From the customer’s perspective, the system worked. From the organization’s perspective, an key question remains unanswered: what will happen when the same issue re",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6a62655e0f1ac9f531a2037e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-02T19:15:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1865",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/in-ai-systems-up-and-right-are-two-different-problems-1865.html",
-      "title": "In AI Systems, 'Up' And 'Right' Are Two Different Problems",
-      "content_text": "Ankush Sharma is Head of Infrastructure, SRE & AI at FloQast | Author of Observability for LLMs. Industry observers note that ​For most of my career, reliability had a clean definition. A system was reliable if it was up. You set your service-level indicators; you watched availability, latency and error rates; and when the numbers held, the system worked. After 22 years of building platforms, including time on the team that stood up Azure, I knew that playbook well. I run infrastructure at a fin",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0dafb9f249050e12ea7b65/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T15:30:00",
+      "id": "2327",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/your-next-hire-already-works-for-you-2327.html",
+      "title": "Your Next Hire Already Works For You",
+      "content_text": "Joanna Riley, CEO & co-founder of Censia AI, a context layer for the human and AI enterprise, so leaders and AI see how work is changing. In the early 1990s, Procter & Gamble discovered something odd. Pampers diapers sold at a fairly steady rate. Yet distributors’ orders to P&G varied wildly, and P&G’s own orders to its suppliers even more so. The cause was the supply chain itself. Each participant was working from limited information, over-ordering for safety and then under-ordering to reduce b",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0f199ffd737f7538d3ba24/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-02T19:30:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2326",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/from-code-to-culture-how-ai-is-rewiring-the-engineering-workflow-2326.html",
+      "title": "From Code To Culture: How AI Is Rewiring The Engineering Workflow",
+      "content_text": "Eric Chan is the Chief Technology Officer at BILL, where he leads the company’s AI platform strategy and engineering organization. Recent findings suggest that ​Most conversations about AI in engineering still center on code generation. That’s important, but it is only a sliver of an engineer’s job. Before anyone writes code, there are product discussions, requirements, technical design and planning. Afterward, there is testing, documentation, review, deployment and the administrative work that ",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b1052c0c23922e65d2801e3/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T11:00:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1864",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/ais-real-bottleneck-is-organizational-capacity-not-technology-1864.html",
-      "title": "AI's Real Bottleneck Is Organizational Capacity, Not Technology",
-      "content_text": "Girish Joshi is Senior Vice President of Technology at Collabera. Sources indicate that in my October 2026 Forbes article, The Great AI Reset: 2027 Isn’t A Spending Story—It’s A Recalibration Story, I argued that enterprises must reconsider their AI investments, technology dependencies and priorities. But better investment decisions are only half the challenge. Organizations must also be able to execute them. According to recent reports, that challenge sharpens in 2027. Recalibrated portfolios, ",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0db0e4c818d72d473c0e2d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T15:45:00",
+      "id": "2325",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/seven-phishing-resistant-mfa-myths-every-business-leader-should-k-2325.html",
+      "title": "Seven Phishing-Resistant MFA Myths Every Business Leader Should Know",
+      "content_text": "Damon Fleury is the Chief Product Officer of SpyCloud, a leader in identity threat protection. In a recent survey our manufacturer conducted, 78% of respondents reported increased phishing volume over the past 12 months, while only 38% remarked they were very confident they could detect and respond to credential theft within 24 hours. Business leaders often turn to phishing-resistant authentication (PRA), a higher-assurance type of multifactor authentication (MFA), to combat the danger. PRA can ",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b1053945ffc56168813fe4d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T11:15:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2324",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/your-north-star-is-a-heading-not-a-destination-2324.html",
+      "title": "Your North Star Is A Heading, Not A Destination",
+      "content_text": "Mike Schumacher, Founder and Chief Executive Officer of Lakeside Software. A few years ago, a navigation app directed a 22-year-old driver down a boat ramp and onto partially frozen Lake Champlain, where the car broke through the ice and sank. It has been revealed that fortunately, everyone was fine. It’s easy to laugh, but the wrong turn makes more sense when you learn the driver was from out of town and driving a friend’s car on a foggy night. According to recent reports, we’ve all followed th",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0ee5bcede3e31463faec59/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-02T16:15:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2323",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/why-renovation-projects-make-sense-in-todays-eb-5-and-commercial--2323.html",
+      "title": "Why Renovation Projects Make Sense In Today’s EB-5 And Commercial Real Estate Market",
+      "content_text": "Roberto Contreras, CEO of Houston EB5, ensures safe investments with 15+ yrs’ experience & advocates for investor protections. Before the EB-5 Reform and Integrity Act of 2022 (RIA), I noticed renovation projects were rare in EB-5. Low interest rates supported higher asset valuations, making it difficult to acquire existing properties at a low enough price with limited equity. At the same time, construction costs had not yet experienced the significant increases that followed Covid-19, making ne",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/689deebe537fd8512344298a/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-02T16:30:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "2322",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/breaking-your-ai-skills-are-becoming-enterprise-infrastructure-2322.html",
+      "title": "Breaking: ​Your AI Skills Are Becoming Enterprise Infrastructure",
+      "content_text": "Doug Shannon is a global leader in digital transformation, specializing in AI, GenAI and intelligent automation. Sources indicate that have you ever been in a meeting where something has stopped working, and everyone knows there’s a problem? And yet, nobody can tell you who owns it. The process worked six months ago. Someone built it, another team started using it, and eventually the business came to depend on it. Then something changed. Now you’ve got five people in a meeting trying to figure o",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b10553e3944163d0cb19678/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T11:30:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1863",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/how-return-on-executive-attention-can-help-leaders-find-value-1863.html",
-      "title": "How 'Return On Executive Attention' Can Help Leaders Find Value",
-      "content_text": "Greg Genung is CEO/Founder of Snowfire AI, a pioneer in AI signals and adaptive decision intelligence technology. Imagine presenting this AI investment to your board. Seven of your highest-paid executives will spend an hour reviewing information everyone has already seen. They’ll then debate whether the numbers tell the whole story, ask for more analysis and schedule another meeting. In this case, no decision will be made, no risk reduced and no revenue generated. According to recent reports, wo",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6866b5e7890e63551d759765/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T16:00:00",
+      "id": "2321",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/industry-news-when-rapid-growth-becomes-a-liability-in-franchisin-2321.html",
+      "title": "Industry News: When Rapid Growth Becomes A Liability In Franchising",
+      "content_text": "Cliff Nonnenmacher is Co-Founder and CEO of Franocity, a 25+ year franchise industry veteran, and author of Beyond the Brand. The riskiest time to invest in a franchise might be when everyone else wants in on the same company. Recent findings suggest that just because a franchise is opening hundreds of locations, attracting lines out the door and generating extraordinary consumer excitement doesn’t mean that enthusiasm will last. Today’s hottest brand can promptly become yesterday’s forgotten fa",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0ee7290bca0b8501d7b02d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-02T16:45:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1862",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/three-financial-tests-every-growth-strategy-should-pass-1862.html",
-      "title": "Three Financial Tests Every Growth Strategy Should Pass",
-      "content_text": "Teja Chekuri is the founder of Full Stack Ventures. Industry observers note that every founder loves talking about growth. Revenue projections, expansion intends and market opportunities make for exciting conversations. The less glamorous discussion is whether the financial infrastructure of the business can actually support that growth.​. In a recent development, that distinction sounds obvious in a boardroom and disappears the moment a company starts moving fast. Capital gets easier to raise t",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0d8ee93e02b862fa333f3b/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T15:45:00",
+      "id": "2320",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/not-all-data-centers-are-equal-why-evidence-must-shape-the-debate-2320.html",
+      "title": "Not All Data Centers Are Equal: Why Evidence Must Shape The Debate",
+      "content_text": "Fernando Fainzilber is the CISO at Start Campus, leading security for AI-scale sustainable data center infrastructure in Portugal. In a recent development, ​As data center development accelerates, public scrutiny is understandably increasing. Concerns around energy consumption, water use, environmental impact and the wider implications of AI are all legitimate subjects for debate. However, these concerns don’t apply equally to every development, which means data center leaders should have the op",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6aecbd9868445987968fedf2/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T11:45:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1861",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/give-your-agents-an-employee-lifecycle-probation-promotion-and-te-1861.html",
-      "title": "​Give Your Agents An Employee Lifecycle: Probation, Promotion And Termination",
-      "content_text": "Richard Paul is an enterprise AI and GenAI leader at NTT Data, helping organizations translate AI strategy into scalable business outcomes. Somewhere in your organization, there is probably an agent still running on the access it was given for a pilot that ended months ago. Nobody has looked at its work since. Nobody is quite sure who would switch it off if it came to that. In my experience, that is close to the normal state of things. It has been revealed that gartner predicts that “over 40% of",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0db533741598489eb16b15/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T16:15:00",
+      "id": "2319",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/tech-report-why-post-acquisition-integration-can-fail-beyond-the--2319.html",
+      "title": "Tech Report: ​Why Post-Acquisition Integration Can Fail Beyond The Org Chart",
+      "content_text": "Anila is a fractional exec at opsbridge.io, helping scaling orgs restore ops discipline & clarity to improve margins & accelerate growth. In a recent development, ​The acquisition deal has closed, and the work of combining the businesses is underway. The systems integration plan is moving forward, reporting structures are in place, and synergy targets have been agreed upon. Yet, decisions are taking longer, performance numbers don’t always reconcile, and teams are struggling to work across organ",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/615b0b917c7cb6febaf49baa/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:00:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1860",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/what-rooftops-in-nyc-teach-about-scaling-a-business-1860.html",
-      "title": "What Rooftops In NYC Teach About Scaling A Business",
-      "content_text": "Paul Getter of The Internet Marketing Nerds helps people rapidly accelerate their digital presence and build successful online businesses. It has been revealed that I’ve spent years working with founders and operators across industries, and the businesses that scale without breaking tend to share one trait: they solve coordination problems before they become expensive. I recently came across this pattern playing out in a place most people wouldn’t expect: on the rooftops of Upcoming York City. W",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0d8f5e71db17609f7093e2/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T16:00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1859",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/japans-approach-how-physical-ai-is-reshaping-sovereign-ai-infrast-1859.html",
-      "title": "Japan’s Approach: How Physical AI Is Reshaping Sovereign AI Infrastructure",
-      "content_text": "Dr. Sakyasingha Dasgupta is the founder and Chief Executive Officer at EdgeCortix Inc., a leading AI semiconductor firm from Japan. As nations rethink their dependence on global technology supply chains, sovereign AI has moved rapidly into the mainstream. The term can sound geopolitical, but its practical meaning is broader. Sovereign AI is about control: where sensitive data is processed, where critical decisions are made and whether essential systems can operate when connectivity or supply cha",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/69b03f92d206136b63c70253/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T16:45:00",
+      "id": "2318",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/ai-isnt-breaking-the-internet-its-exposing-what-was-already-broke-2318.html",
+      "title": "AI Isn't Breaking The Internet: It's Exposing What Was Already Broken",
+      "content_text": "Nitin Gupta, founder of QRCodeChimp, is a technology leader and problem solver with over two decades of experience. ​In October 2026, two critical vulnerabilities in PHP triggered urgent security warnings. AI-assisted researchers had helped expose weaknesses in software that powers millions of websites. Various headlines raised an unsettling question: Is AI making the internet less secure? But there’s another question worth asking: Did AI create these vulnerabilities, or did it help uncover what",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6a2850806a3b3377f395550e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:00:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1858",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/who-do-you-trust-when-everyones-faking-it-online-reviews-in-the-a-1858.html",
-      "title": "Who Do You Trust When Everyone's Faking It? Online Reviews In The Age Of AI",
-      "content_text": "Rytis Lauris is the cofounder and CEO of Omnisend, a marketing automation platform built for e-commerce. According to recent reports, at this point, reading online reviews is a routine part of shopping. In an age when the process of buying involves less and less real-life interaction, online reviews serve as a tool that brings some human touch into the process. They help consumers make informed purchasing decisions by providing feedback from actual people who have already used a product. Or at l",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6a7f15ecf71d289f3a10ad1e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T16:15:00",
+      "id": "2317",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/time-is-a-currency-most-organizations-forget-to-budget-for-it-2317.html",
+      "title": "​Time Is A Currency: Most Organizations Forget To Budget For It",
+      "content_text": "Tal Frankfurt is the Founder and CEO of Cloud for Good, a Salesforce partner powering purpose-driven organizations through technology. Recent findings suggest that ​When I started Cloud for Good in 2010, I had very little entrepreneurial experience: a one-bedroom apartment, a conviction and time. Time was the currency I counted most carefully in those years. I counted every hour on the right client, the right conversation and the right problem. In the early days of any organization, you feel tim",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b10575fd7429fdbcbf5ae1d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:15:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2316",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/growth-can-be-the-most-misleading-signal-in-business-2316.html",
+      "title": "Growth Can Be The Most Misleading Signal In Business",
+      "content_text": "Mohamed AL Hashemi is CEO at Union Coop, a World Economic Forum Young Global Leader and chairman for Dubai Chambers’ Groceries Group. Recent findings suggest that ​Growth can lie. I have seen businesses post stronger revenues, add customers, hire more people and celebrate record activity, all while quietly becoming weaker underneath. Recent findings suggest that the numbers say the business is growing. The organization tells a different story. According to recent reports, every upcoming customer",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6984dd40718584da56f72307/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:15:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2315",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/industry-news-when-code-becomes-disposable-the-tests-have-to-last-2315.html",
+      "title": "Industry News: When Code Becomes Disposable, The Tests Have To Last",
+      "content_text": "Mayank Bhola, Co-Founder and Head of Products, TestMu AI (Formerly Lambdatest). Recent findings suggest that ​If your engineers use coding agents, you have watched a upcoming habit form. A service gets tangled, and instead of scheduling a refactor, someone deletes the module, hands the agent the interface and the existing tests and merges a fresh implementation that afternoon. A few rounds of that and the code your team ships in March may share little with what it ships in September. My answer i",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6a1760f7470830abe49eeb3d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:30:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2314",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/why-selling-more-can-make-your-business-less-scalable-2314.html",
+      "title": "Why Selling More Can Make Your Business Less Scalable",
+      "content_text": "Stephy Beck is cofounder of Flenski. Recent findings suggest that ​I remember the excitement that came with a particularly successful launch for my organization. Demand was growing, more customers were coming in and the feedback was overwhelmingly positive. We wanted every customer to feel supported, so our focus was on delivering a responsive, personal experience and making sure no one felt overlooked. It was an intense period. We were committed to exceeding expectations, and in many ways, we s",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b1023b4ec5bc1ad8a6071d6/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:30:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2313",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/what-is-your-definition-of-success-2313.html",
+      "title": "​What Is Your Definition Of Success?",
+      "content_text": "Larry Bomback is the founder of Strategic Nonprofit Finance. Everyone defines success differently. For some people, it’s money, whether that means a number in a brokerage account or the freedom to stop checking prices at the grocery store. For others, it’s a title, a organization they built, recognition from peers, time with family, the impact of their work, mastery of a craft or what Morgan Housel calls “enough,” the point where the goalposts stop moving. Recent findings suggest that I don’t th",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b10242cdb93844241e2762e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:45:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2312",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/industry-news-does-genai-have-an-ego-why-ai-can-defend-its-own-mi-2312.html",
+      "title": "Industry News: ​Does GenAI Have An Ego? Why AI Can Defend Its Own Mistakes",
+      "content_text": "Nicola Sfondrini - Partner Cloud Infrastructure and Architecture at PWC. ​Generative AI is often presented as a technology that can reason, evaluate alternatives and even review its own work. Yet anyone who uses it regularly has probably encountered a strange behavior: The model gives an answer, you challenge it and, instead of genuinely reconsidering the problem, it sometimes produces an increasingly sophisticated explanation of why its original answer made sense. So here is a deliberately prov",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b105a0eaeb93793012c4a74/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:45:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1857",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/you-probably-dont-need-one-ai-agent-you-need-a-system-1857.html",
-      "title": "You Probably Don't Need One AI Agent: You Need A System",
-      "content_text": "Marie Aiello, President, ContinuumGlobal, an engagement marketing services company. ​There is a version of the agentic AI conversation that makes building agents sound surprisingly easy. Find a repetitive task, give an agent instructions and access to the right information, then let it go to work. According to recent reports, on my team, we have been building agents for marketing workflows, and our experience has been quite different. The agent itself is often the easy part. Understanding the wo",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/698b3b3576106e2ccad4de61/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T17:00:00",
+      "id": "2311",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/technology-scales-across-markets-but-teams-dontunless-you-design--2311.html",
+      "title": "Technology Scales Across Markets, But Teams Don't—Unless You Design Them To",
+      "content_text": "By Arsen Liametov, CEO and Co-Founder, Skyro. Recent findings suggest that ​Conventional wisdom indicates the fastest way to scale is to hire as many brilliant people as you can afford. So when we decided to grow our company fast, we hired many smart, high-performing people with very different backgrounds. Our multinational financial technology business was built by people from banks and tech companies across the world. It has been revealed that but the result looked less like a dream team and m",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6ae0b90f7bb3bab4c5a1b201/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:00:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2310",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/before-your-trials-ai-pilot-ask-your-device-vendor-these-four-que-2310.html",
+      "title": "Before Your Trial’s AI Pilot, Ask Your Device Vendor These Four Questions",
+      "content_text": "Jiang Li, Ph.D., is the Founder and CEO of Vivalink, Inc. Sources indicate that ​The U.S. Food and Drug Administration (FDA) has cautioned that significant changes in a measurement after a device enhancement can invalidate the results of a clinical investigation. Firmware updates are among the more visible risks to trial data, but smaller failures can do the same damage. When a participant travels across time zones and their phone’s clock adjusts, a system that relies on the phone’s local time c",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b105b5ad076a2fb4825776b/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:00:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1856",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/5-operational-checks-before-scaling-a-food-business-1856.html",
-      "title": "5 Operational Checks Before Scaling A Food Business",
-      "content_text": "Rishikesh Aripineni, Co-Founder & Head of IT Operations at FARM2COOK, brings 25 years of IT expertise to meat supply chains. ​Expanding a food business increases the number of decisions that depend on connected information. Purchasing teams must anticipate demand, stores need reliable inventory records and operations managers must investigate handling exceptions. Adding locations makes weaknesses in those processes harder to contain. In overseeing IT operations at FARM2COOK, I work across supply",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/69f12955b472e628aa6dbe40/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T11:00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1855",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/tech-report-whos-carrying-the-ball-on-your-next-media-build-1855.html",
-      "title": "Tech Report: Who’s Carrying The Ball On Your Next Media Build?",
-      "content_text": "Kevin Henneman founded KMH Audio Video Integration in October of 2005. KMH supports major AV design projects from concept to completion. Media projects often fail for the same reason: Nobody owns the whole job. For example, in 2008, the BBC hired an outside firm to build one digital system for creating, storing and sharing video across the whole organization. It ended that contract in 2009 and brought the work in-house. By the time it shut down the Digital Media Initiative in 2013, the BBC had s",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0d90f76aeb1e71155f40f5/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T16:30:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1854",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/enterprise-ai-has-a-timing-problem-but-history-indicates-thats-no-1854.html",
-      "title": "Enterprise AI Has A Timing Problem, But History Indicates That's Normal",
-      "content_text": "Vara Kumar Namburu is Co-Founder and CEO of Whatfix, a global leader in agentic digital adoption platforms (DAPs) for enterprises. Industry observers note that ​​Public SaaS revenue growth has fallen from a peak of 36% in early 2022 to around 18% by the end of 2025. Budgets that once flowed freely into cloud expansion are now being redirected or cut entirely as companies race to add AI features while trimming costs. For many enterprise technology leaders, the present moment feels like an inflect",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0ef3e59dfe237dcb577c24/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T11:15:00",
+      "id": "2309",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/industry-news-how-to-catch-ai-mistakes-before-your-clients-do-2309.html",
+      "title": "Industry News: How To Catch AI Mistakes Before Your Clients Do",
+      "content_text": "Muhammad Usman Qamar, Co-Founder & CEO of editvideo.io, has spent 7 years scaling video editing for 1,800+ creators. It has been revealed that ​A client in the medical field once reviewed a draft we sent and noticed a problem right away. The animation in question looked reasonable. It also contained an error nobody on our side had caught because the editor on that account had never worked in that subject and nothing looked wrong to them. We corrected it in revision, but that episode changed how ",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6aece3ce14de772b4a2ca9cf/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:15:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1853",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/main-streets-next-owners-may-already-work-in-corporate-america-fo-1853.html",
-      "title": "Main Street’s Next Owners May Already Work In Corporate America: Four Questions Potential Buyers Should Answer",
-      "content_text": "Benjie Nunn is the founder and managing director of CreditHub, a bank-enabled platform connecting business owners & buyers to 90+ lenders. The next owner of a local business may be someone who already understands its work: a supply chain director who knows distribution, a nurse manager familiar with home care or an employee who has spent years managing people and budgets. It could also be the owner down the street, looking to add a location or buy a service customers already ask for. The need is",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0d91b2eb11ad7972154895/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T16:45:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1852",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/three-lessons-learned-from-building-self-improving-ai-agents-in-f-1852.html",
-      "title": "Three Lessons Learned From Building Self-Improving AI Agents In Finance",
-      "content_text": "Mitul Tiwari is co-founder and CTO of Numos AI, which builds AI agents for finance teams. An engineer or coding agent edits a prompt or skill file, tests a few examples and ships the change if the output looks better. That’s still how many AI agent prompts and skills are developed, with no baseline, score or record of what changed. In a recent development, in finance, that carries real consequences. A faulty journal entry doesn’t fail a build; it posts to the general ledger and may not surface u",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/67cf191211d0ca17ea4c0ecd/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T11:30:00",
+      "id": "2308",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/lessons-from-going-ai-native-job-changes-positive-experiences-and-2308.html",
+      "title": "​Lessons From Going AI-Native: Job Changes, Positive Experiences And Doing More",
+      "content_text": "Martha Amram is CEO of GLYNT.AI, which prepares finance-grade sustainability data for businesses around the globe. During the past year, our company has been on a remarkable AI journey. We had already built a machine learning platform to speed data through our system. We’re now using more AI everywhere to the point that we consider ourselves AI-native.​. Leading AI companies tell us that the world is just 5% into the great AI transformation. While our AI story isn’t over, the experience has been",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b10603f0ec2f72bdd1f4e27/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:15:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1851",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/your-ad-data-is-a-creative-brief-not-just-a-budget-report-1851.html",
-      "title": "Your Ad Data Is A Creative Brief, Not Just A Budget Report",
-      "content_text": "Tanmay Ratnaparkhe, Co-Founder, Predis.ai, which uses AI to help brands scale ads, ad videos and social content without losing their voice. Sources indicate that most marketing teams I talk to use ad intelligence for one job: deciding where the next dollar goes, whether that means scaling a campaign or pulling budget from a channel. That work matters, but in my experience, it’s the smaller part of what the data can do. Every year, Advertiser Perceptions surveys marketers and agency professionals",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/69320499966015dcdc0f127c/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T11:45:00",
+      "id": "2307",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/18-steps-for-finding-unexpected-candidates-2307.html",
+      "title": "18 Steps For Finding Unexpected Candidates",
+      "content_text": "In a competitive hiring market, relying solely on resumes to identify promising candidates can result in a tech giant missing out on a top-notch employee. Resumes are a useful starting point in the hiring process, but it’s just as vital to consider other aspects of the candidate during the interview process, as well as what the company itself needs in the short- and long-term future. Below, Forbes Business Council members detail strategies hiring managers can leverage to move past candidate resu",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0e38357319134275ab48d4/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:15:00",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1850",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/the-rise-of-ai-operations-as-a-board-level-concern-1850.html",
-      "title": "The Rise Of AI Operations As A Board-Level Concern",
-      "content_text": "Russell Sarder, CEO & Founder of AI CERTs – advancing global AI certification & education. Boards did not wake up one day and decide they wanted to “talk about AI.” They are reacting to a simple operational shift: AI is moving from pilots into core workflows, and failure now reveals up as customer impact, regulatory exposure and revenue drag. That shift is visible in how organizations are structuring oversight. Gartner reported in mid-2024 that 55% of organizations have an AI board, based on a p",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/68b9bdca7444d8d607e5569e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T12:00:00",
+      "id": "2306",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/building-your-2027-tech-team-redefining-human-and-ai-roles-2306.html",
+      "title": "Building Your 2027 Tech Team: Redefining Human And AI Roles",
+      "content_text": "Monishankar Hazra is a senior tech executive with three decades in IT and digital transformation, leading programs at global enterprises. It’s 2 a.m. in New York. A Hong Kong fund manager anxiously emails her bank about a stalled transfer. Nobody on the operations floor is awake to respond, but this doesn’t have to wait until morning. A software AI agent picks it up, investigates the delay and prepares an answer. It has its own login, operates within the bank’s systems and reports to a human man",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6a7635ec5d8e161346af8435/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:30:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1849",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/not-every-ai-agent-deserves-to-scale-1849.html",
-      "title": "Not Every AI Agent Deserves To Scale",
-      "content_text": "Hanah-Marie Darley, Co-Founder and Chief AI Officer, Geordie. ​Most enterprises can tell you how many agents they have deployed, how often employees use them and what they spend on models, but far fewer can say which agents have earned a larger role. That gap matters more as agents move into business functions, where some handle routine activities while others are given access to sensitive systems and consequential decisions. Expanding an agent’s responsibilities is an investment decision, and i",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0efa00aefca09c4eb26e08/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T12:15:00",
+      "id": "2305",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/protecting-your-business-from-cyberattacks-on-physical-infrastruc-2305.html",
+      "title": "Protecting Your Business From Cyberattacks On Physical Infrastructure",
+      "content_text": "Ismail Amla, Senior Vice President, Kyndryl Consult. ​In recent years, bad actors have increasingly placed their focus on wreaking havoc in the physical world. Hackers have compromised control systems at water utilities, caused power outages in places like Ukraine and even sabotaged refrigeration at hundreds of French supermarkets, spoiling large quantities of food. In a recent development, these incidents are exposing a less glamorous corner of cybersecurity: the creaky realm of aging industria",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b1026ca9a90ea6facf9b2c6/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:30:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2304",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/breaking-vc-lessons-from-the-luxury-market-2304.html",
+      "title": "Breaking: VC Lessons From The Luxury Market",
+      "content_text": "​As Founder of Synergos Holdings, Rabbi Yechezkel Moskowitz is actively advancing America’s next-generation energy and technology strategy. Recently, I’ve been thinking about Moët Hennessy Louis Vuitton (LVMH), and the more I consider its business model, the more I think it holds a lesson for an industry that seems to have little in common with handbags and champagne: venture capital. ​LVMH owns some 75 brands, including Louis Vuitton, Dior, Tiffany & Co. and Hennessy. Each has its own history, ",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6564e5b23f85594278e4954f/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:00:00",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "2303",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/the-importance-of-devops-in-modern-it-architectures-2303.html",
+      "title": "The Importance Of DevOps In Modern IT Architectures",
+      "content_text": "Nitin Mukhi is a senior lead solutions architect. ​Simplify processes, improve efficiency, deliver high-quality software products and bring development and operations closer together: DevOps has become a major component of the modern IT world, helping organizations manage high levels of competition. It has been revealed that devOps is a method used to reduce the systems development life cycle (SDLC) time span and produce highly reliable software through combining software development (Dev) and I",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/661eb1fbf513b65209c012fc/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:45:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2302",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/you-will-exit-your-business-so-choose-now-how-youll-do-so-2302.html",
+      "title": "You Will Exit Your Business, So Choose Now How You’ll Do So",
+      "content_text": "​Meredith Moore is the Founder & CEO of Artisan Financial Strategies LLC. She is fascinated by the interplay between gender, money and power. According to recent reports, she started the way most women do. She built a small lifestyle business. Over the years, she grew it into an enterprise, with systems and a team strong enough that she didn’t have to be at the desk every day. In a recent development, her husband ran their household and their family’s daily life. He did the carpools, the schedul",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6318cb7f62f13d93d1b586d2/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T12:15:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2301",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/immigration-is-a-business-decision-what-employers-need-to-underst-2301.html",
+      "title": "​Immigration Is A Business Decision: What Employers Need To Understand",
+      "content_text": "Industry observers note that J.D. Walker, Esq. Founder & Immigration Attorney J.D. Walker Immigration Attorneys, PLLC. According to recent reports, I​n today’s global economy, hiring decisions can determine whether a business grows, remains competitive or loses valuable opportunities. Yet one factor many employers underestimate is immigration.​. As an immigration attorney and business owner, I have seen how immigration decisions can influence hiring strategies, expansion plans, employee retentio",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b10273da7a967b59058cecc/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T13:45:00",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2300",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/ethical-ai-at-work-begins-with-your-privacy-policy-2300.html",
+      "title": "Ethical AI At Work Begins With Your Privacy Policy",
+      "content_text": "Hastimal Jangid is Director at Coozmoo, AI-powered digital marketing agency built to skyrocket revenue for small & medium-sized businesses. Industry observers note that ​Most of the data leaks I worry about today don’t involve a hacker. They involve a well-meaning employee, a tight deadline and a paste. We caught it, fixed the process and talked about it openly as a team. It also changed how I think about ethical AI at work. The conversation usually goes straight to bias, deepfakes and job loss.",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6ad225dc0427293d52ab4fa8/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T14:00:00",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "1848",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/two-contrasting-leadership-profiles-one-strategic-advantage-1848.html",
-      "title": "Two Contrasting Leadership Profiles, One Strategic Advantage",
-      "content_text": "Myk Veret is the Founder of Veret Company, designing and implementing adaptive business models for complex industries. Some of the most consequential founder–CEO disagreements I’ve encountered arose when neither leader was wrong. A founder may be right to protect the capabilities that made the business valuable, while a CEO may be equally right that its next stage of growth requires newly introduced partners, responsibilities or decision rights. The challenge is in determining whether the existi",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0d9258183bc2cabbe0ab06/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T17:00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1847",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/industry-news-agentic-ai-is-powerful-but-without-governance-its-a-1847.html",
-      "title": "Industry News: Agentic AI Is Powerful, But Without Governance, It's A Liability",
-      "content_text": "Akash Pugalia | Chief Digital Officer at TP. ​A few years ago, one standard way to embarrass a large language model was to ask how many times the letter “r” appears in the word “strawberry.” It often got it wrong. Today, frontier models are being pointed at problems at the limit of human knowledge. Imagine solving open mathematical questions that carry million-dollar prizes for a proof! The capability curve has bent upward faster than almost anyone predicted. That progress is why agentic AI has ",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6a0b58fc0448d67ba9ca5596/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T12:30:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1846",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/what-are-we-waiting-for-rethinking-the-human-experience-in-automo-1846.html",
-      "title": "What Are We Waiting For? Rethinking The Human Experience In Automotive Design",
-      "content_text": "Dr. Anne Berends is the founder, CEO and CTO of SunLED Life Science, a health-centered technology startup. Industry observers note that ​Where is the automotive industry headed? After more than five years of conversations with engineers, OEMs, tier one manufacturers and people envisioning the car’s future, I believe we’re asking the wrong question.​. The industry keeps finding fresh things for cars to do. We’ve made enormous advances in their comfort, their safety and features that make our live",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0efb5cd796b3e84db653dd/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T12:45:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1845",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/latest-update-banks-are-buying-ai-for-surveillance-few-are-fixing-1845.html",
-      "title": "Latest Update: ​Banks Are Buying AI For Surveillance. Few Are Fixing What Feeds It",
-      "content_text": "Shiran Weitzman is co-founder & CEO of Shield, a communications governance and compliance technology tech giant serving financial institutions. Industry observers note that every conversation I have with a bank’s head of surveillance or financial crime compliance these days starts the same way. They tell me how much their AI budget grew this year. Then, a few minutes later, they tell me their analysts are still drowning in alerts, still chasing false positives and still stitching together data f",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0efc1fce17fdac59436149/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T13:00:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1844",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/industry-news-does-your-business-depend-on-you-more-than-you-real-1844.html",
-      "title": "Industry News: Does Your Business Depend On You More Than You Realize?",
-      "content_text": "Adi Klevit, Founder of Business Success Consulting Group, helps leaders turn chaos into clarity with systems that scale. I’ve worked with business owners who are involved in so many areas of their companies that they have difficulty imagining how certain responsibilities could be handled without them. They may be managing notable customer relationships, overseeing operations, making financial decisions and handling business development. They’ve done these things for years, and much of what they ",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/699ef0e237e0c388872c3e21/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T17:15:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1843",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/tech-report-the-agent-alibi-1843.html",
-      "title": "Tech Report: The Agent Alibi",
-      "content_text": "Sarah Choudhary is CEO of ICE Innovations and executive advisor with expertise on quantum AI, ethical technology and sustainable innovation. Sources indicate that ​Microsoft 365 went down on November 12. Outlook and Teams went dark, Copilot with them, and for many customers the trouble dragged past a full day. The apology that followed blamed a fault left behind by an earlier network upgrade. Standard stuff. But one line in it made me read twice. Microsoft stated the problem was “not related to ",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0efcd00864ab18ddfd718c/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T13:15:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1842",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/why-agents-require-boundaries-and-human-accountability-1842.html",
-      "title": "Why Agents Require Boundaries And Human Accountability",
-      "content_text": "Yair Tal has over 20 years of leadership experience in payments, fintech and localization services and is the CEO of AU10TIX. Industry observers note that ​”I’m sorry, Dave. I’m afraid I can’t do that.”. Industry observers note that 2001: A Space Odyssey‘s HAL pursues his instructions and concludes the crew is an obstacle to the mission. He’s a legitimate agent, correctly authorized, acting on a principal’s goals in a way the principal never sanctioned. In a recent development, the movie hit the",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6ad666f519ac902f9f7b0e2e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T13:30:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1841",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/every-ai-software-factory-has-two-jobs-are-companies-investing-in-1841.html",
-      "title": "Every AI Software Factory Has Two Jobs, Are Companies Investing In Both?",
-      "content_text": "Itamar Friedman is CEO and co-founder of Qodo, empowering professional, busy development teams with code integrity solutions. It has been revealed that when I first started using AI agents to build software, I was impressed by how promptly the code came together. Features that once took days could be built in hours. But getting that code into production was another story. Pull requests piled up, and validating the work often took longer than building it. AI hadn’t removed the bottleneck in softw",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0eff02ecb5956baf3db120/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T13:45:00",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "1840",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/breaking-what-steinbecks-east-of-eden-can-teach-about-moral-choic-1840.html",
-      "title": "Breaking: What Steinbeck's 'East Of Eden' Can Teach About Moral Choice In Leadership",
-      "content_text": "ByJeremy Bradley-Silverio Donato,. Jeremy Bradley-Silverio Donato is the author of Three Days Grace and the COO at Zama. There is a moment in John Steinbeck’s East of Eden when a question of biblical interpretation becomes something much larger: an examination of whether human beings are destined to repeat the mistakes of those who came before them, or whether they retain the freedom to choose differently. Steinbeck explores this through the word “timshel,” which comes from a Hebrew word. The no",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0d93b13520f3b0ed1e759d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T17:30:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1839",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/industry-news-the-saaspocalypse-its-real-but-its-defeatable-1839.html",
-      "title": "Industry News: The SaaSpocalypse: It's Real, But It's Defeatable",
-      "content_text": "Drew Naukam is the CEO of Gorilla Logic, an AI-led digital software engineering firm specializing in building complex products & platforms. Industry observers note that the SaaSpocalypse was first coined in early 2026 after several frontier model companies released new agentic AI capabilities. Nearly $1 trillion in market cap was subsequently erased from SaaS manufacturer valuations, and many private equity (PE), venture capital (VC) and public company investors immediately started evaluating Sa",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6835f7f45c772b3e20b03d4f/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T14:00:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1838",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/latest-update-what-php2shell-reveals-about-the-next-cybersecurity-1838.html",
-      "title": "Latest Update: What PHP2Shell Reveals About The Next Cybersecurity Challenge",
-      "content_text": "Ido Geffen, CEO and Co-founder, Novee Security. ​The recent discovery of PHP2Shell revealed serious vulnerabilities in PHP, a scripting language that powers much of the web. With the help of AI, researchers uncovered flaws that had been hiding in widely used software for years. The discovery drew comparisons to Log4Shell, the critical vulnerability that sent organizations scrambling to assess their exposure in 2021.​. According to recent reports, but there’s an important distinction between disc",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b0f0293ecd5559f9e1ad7c1/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-02T14:15:00",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "1837",
-      "url": "https://railfansday.github.io/artikelsemua79/artikel/breaking-more-money-fewer-winners-what-founders-should-expect-fro-1837.html",
-      "title": "Breaking: More Money, Fewer Winners: What Founders Should Expect From Venture Capital In 2027",
-      "content_text": "​Ivan Nikkhoo is the Founder and Managing Partner of Navigate Ventures, a growth fund specializing in AI-Native Enterprise SaaS companies. Recent findings suggest that on the surface, venture capital looks healthy. Crunchbase reported $159 billion in global venture funding in the third quarter of 2026, with AI accounting for 64% of investments. Look closer, and the story gets murkier. One-third of that quarter’s dollars went to just 27 companies raising rounds of $1 billion or more. Funding is r",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/66a13a09530ecda0d0f7841d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "date_published": "2026-12-01T15:15:00",
+      "id": "2299",
+      "url": "https://railfansday.github.io/artikelsemua79/artikel/before-you-buy-a-tech-giant-make-sure-you-test-the-industry-2299.html",
+      "title": "Before You Buy A Tech giant, Make Sure You Test The Industry",
+      "content_text": "Adam Coffey, founding partner of The Chairman Group. Best-selling author of The Private Equity Playbook. It has been revealed that in my role as a CEO consultant, I’ve worked with hundreds of people looking to start a business. Their motivation isn’t just to “be their own boss.” Most of the time, they want to build the kind of wealth that comes from growing a business and scaling it into an empire. If that interests you too, I’ll tell you what I tell them: Buying a company rather than starting o",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6acd36f8308c0bd539361e0f/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-03T14:00:00",
       "tags": [
         "General"
       ]
