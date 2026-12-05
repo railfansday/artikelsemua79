@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua79/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 05:10:43 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:01:26 -0000</lastBuildDate>
     
+            <item>
+                <title>Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show</title>
+                <link>https://railfansday.github.io/artikelsemua79/artikel/nvidia-ceo-huang-told-house-lawmakers-he-couldnt-recall-key-detai-2912.html</link>
+                <guid>https://railfansday.github.io/artikelsemua79/artikel/nvidia-ceo-huang-told-house-lawmakers-he-couldnt-recall-key-detai-2912.html</guid>
+                <description>It has been revealed that the transcript of Nvidia CEO Jensen Huang's closed-door testimony to two House committees this week suggests he was unaware of key details regarding the sale of the organization's AI chips in contravention of U.S. export controls. The details of Huang's ...</description>
+            </item>
             <item>
                 <title>"Tone At The Top": Nvidia's Control Sign-Offs Go Up In Smoke As Rehired CEO Probe Reaches Taiwan</title>
                 <link>https://railfansday.github.io/artikelsemua79/artikel/tone-at-the-top-nvidias-control-sign-offs-go-up-in-smoke-as-rehir-2865.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua79/artikel/jensen-huang-testimony-shows-national-security-commitment-nvidia--2490.html</link>
                 <guid>https://railfansday.github.io/artikelsemua79/artikel/jensen-huang-testimony-shows-national-security-commitment-nvidia--2490.html</guid>
                 <description>Jensen Huang's public testimony Thursday demonstrated Nvidia's "broad commitment to partner with government to promote national security and American technology leadership," the company remarked. The chipmaker's CEO answered about 15 hours of Congressional questions across Tuesda...</description>
-            </item>
-            <item>
-                <title>Industry News: Nvidia B300 Servers Hit $3 Million In China's Grey Market As The Same Chips Go On Sale Everywhere Else</title>
-                <link>https://railfansday.github.io/artikelsemua79/artikel/industry-news-nvidia-b300-servers-hit-3-million-in-chinas-grey-ma-2253.html</link>
-                <guid>https://railfansday.github.io/artikelsemua79/artikel/industry-news-nvidia-b300-servers-hit-3-million-in-chinas-grey-ma-2253.html</guid>
-                <description>Just hours after we reported that China's tech giants are redirecting much of their 2027 chip budgets home to Huawei, Enflame and T-Head now that they can't spend on Nvidia chips, the South China Morning Post delivered the other half of the story: the Chinese buyers who still wan...</description>
             </item>
 </channel>
 </rss>
