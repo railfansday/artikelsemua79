@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-05T23:46:09.293068",
-  "total_articles": 3026,
+  "generated_at": "2026-12-06T04:50:21.801598",
+  "total_articles": 3065,
   "by_category": {
-    "General": 2091,
-    "Business & Policy": 224,
+    "General": 2123,
+    "Business & Policy": 227,
+    "AI & Tech": 354,
+    "EV & Auto": 298,
     "Gadgets": 16,
-    "Hardware & Chips": 47,
-    "AI & Tech": 352,
-    "EV & Auto": 296
+    "Hardware & Chips": 47
   },
   "top_sources": {
     "Forbes": 345,
-    "CNBC": 268,
+    "CNBC": 269,
     "Electrek": 199,
-    "Psychologytoday": 170,
-    "Zerohedge": 164,
-    "Realworkfromanywhere": 145,
-    "Weworkremotely": 131,
+    "Zerohedge": 173,
+    "Psychologytoday": 173,
+    "Realworkfromanywhere": 146,
+    "Weworkremotely": 138,
+    "Jalopnik": 87,
     "Caranddriver": 87,
     "Sciencedaily": 86,
-    "Jalopnik": 82,
     "Roadandtrack": 81,
+    "Cleantechnica": 73,
     "Who": 72,
-    "Cleantechnica": 71,
     "Mining": 65,
     "Courthousenews": 62
   }
