@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua79/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 05:08:30 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:57:20 -0000</lastBuildDate>
     
+            <item>
+                <title>Futures Slide As Nvidia Crisis Deepens, Tesla Tumbles After SpaceX Merger Collapses</title>
+                <link>https://railfansday.github.io/artikelsemua79/artikel/futures-slide-as-nvidia-crisis-deepens-tesla-tumbles-after-spacex-3395.html</link>
+                <guid>https://railfansday.github.io/artikelsemua79/artikel/futures-slide-as-nvidia-crisis-deepens-tesla-tumbles-after-spacex-3395.html</guid>
+                <description>US futures are lower as the Nvidia crisis keeps escalating: the chipmaker has until Wednesday to file a 10-Q delayed over "material weaknesses" in internal controls, Jensen Huang heads back to Washington for a classified House Intelligence Committee session on Thursday, CBS repor...</description>
+            </item>
             <item>
                 <title>CIA Head Ratcliffe Reignites Nvidia Spy Controversy In First Public Remarks On Alice Huang's China Intel Link</title>
                 <link>https://railfansday.github.io/artikelsemua79/artikel/cia-head-ratcliffe-reignites-nvidia-spy-controversy-in-first-publ-3191.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua79/artikel/odds-that-jensen-huang-departs-nvidia-again-rise-after-congressio-2697.html</link>
                 <guid>https://railfansday.github.io/artikelsemua79/artikel/odds-that-jensen-huang-departs-nvidia-again-rise-after-congressio-2697.html</guid>
                 <description>Traders on prediction markets see increasing odds that Jensen Huang's return to Nvidia will be temporary, after he faced tough questioning at a congressional hearing on Thursday. Speculators on Kalshi now give about a 1-in-3 chance that Huang is out as CEO by March. The likelihoo...</description>
-            </item>
-            <item>
-                <title>Industry News: Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip</title>
-                <link>https://railfansday.github.io/artikelsemua79/artikel/industry-news-elon-musk-admits-millions-of-tesla-hw3-cars-shipped-2608.html</link>
-                <guid>https://railfansday.github.io/artikelsemua79/artikel/industry-news-elon-musk-admits-millions-of-tesla-hw3-cars-shipped-2608.html</guid>
-                <description>Elon Musk admitted at Tesla’s annual shareholder meeting that the self-driving computer in roughly 4 million Tesla vehicles, Hardware 3 (HW3), has a hardware bug. He stated a flaw in third-party IP on the chip cuts its effective memory bandwidth to about an eighth of AI4’s, when ...</description>
             </item>
 </channel>
 </rss>
