@@ -17,3 +17,4 @@
 {"timestamp": "2026-12-09T19:47:41.628469", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 283, "duplicates": 1194, "total_db_articles": 4274, "stopped_early_by_time_budget": false}
 {"timestamp": "2026-12-10T12:04:47.695734", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 188, "duplicates": 1318, "total_db_articles": 4462, "stopped_early_by_time_budget": false}
 {"timestamp": "2026-12-11T05:08:20.644564", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 312, "duplicates": 1180, "total_db_articles": 4774, "stopped_early_by_time_budget": false}
+{"timestamp": "2026-12-11T22:47:14.127834", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 280, "duplicates": 1236, "total_db_articles": 5054, "stopped_early_by_time_budget": false}
