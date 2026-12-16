@@ -24,3 +24,4 @@
 {"timestamp": "2026-12-14T23:57:36.098248", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 298, "duplicates": 1218, "total_db_articles": 5637, "stopped_early_by_time_budget": false}
 {"timestamp": "2026-12-15T17:36:57.118670", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 241, "duplicates": 1220, "total_db_articles": 5878, "stopped_early_by_time_budget": false}
 {"timestamp": "2026-12-16T08:25:45.457830", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 203, "duplicates": 1322, "total_db_articles": 6081, "stopped_early_by_time_budget": false}
+{"timestamp": "2026-12-16T20:43:18.797147", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 258, "duplicates": 1265, "total_db_articles": 6339, "stopped_early_by_time_budget": false}
