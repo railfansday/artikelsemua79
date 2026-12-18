@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accelerating Full-Text Search in the Lakehouse with Search Optimization</title>
+    <meta name="description" content="According to recent reports, we're excited to announce the general availability of Search Optimization. It speeds up searches for specific words and substr">
+    <meta name="keywords" content="accelerating, full, text, search, lakehouse, optimization">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua79/artikel/accelerating-full-text-search-in-the-lakehouse-with-search-optimi-6839.html">
+    <meta property="og:title" content="Accelerating Full-Text Search in the Lakehouse with Search Optimization">
+    <meta property="og:description" content="According to recent reports, we're excited to announce the general availability of Search Optimization. It speeds up searches for specific words and substr">
+    <meta property="og:image" content="https://www.databricks.com/sites/default/files/2026-12/blog-og-search-optimization_0.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua79/artikel/accelerating-full-text-search-in-the-lakehouse-with-search-optimi-6839.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Accelerating Full-Text Search in the Lakehouse with Search Optimization", "image": ["https://www.databricks.com/sites/default/files/2026-12/blog-og-search-optimization_0.png"], "datePublished": "Fri, 12/18/2026 - 05:30", "dateModified": "2026-12-18T11:44:45.538738", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua79/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua79/artikel/accelerating-full-text-search-in-the-lakehouse-with-search-optimi-6839.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua79/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua79/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Accelerating Full-Text Search in the Lakehouse with Search Optimization", "item": "https://railfansday.github.io/artikelsemua79/artikel/accelerating-full-text-search-in-the-lakehouse-with-search-optimi-6839.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Accelerating Full-Text Search in the Lakehouse with Search Optimization?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, we're excited to announce the general availability of Search Optimization. It speeds up searches for specific words and substrings in text columns of Unity Catalog managed tables. Search for an error code, a trace ID, or a phrase across billions of log lines, and Databri"}}, {"@type": "Question", "name": "What are the key details about Accelerating Full-Text Search in the Lakehouse with Search Optimization?", "acceptedAnswer": {"@type": "Answer", "text": "Many important questions about your data come down to text. Which requests failed with this error? Where else did this transaction ID show up? Which support tickets mention this product defect? The answer is often a handful of rows hidden in terabytes of logs, events, or documents."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="Fri, 12/18/2026 - 05:30">
+    <meta property="article:modified_time" content="2026-12-18T11:44:45.538738">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Accelerating Full-Text Search in the Lakehouse with Search Optimization</h1>
+        <div class="meta-line">🌐 Source: <strong>Databricks</strong> &bull; 📅 Fri, 12/18 &bull; ⏱️ 5 min read (1019 words, 📚 Deep Dive, 🟢 Easy)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, we're excited to announce the general availability of Search Optimization.</li><li style='margin-bottom:6px;'>Many important questions about your data come down to text.</li><li style='margin-bottom:6px;'>These searches are selective: the pattern shows up in only a small fraction of the data.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6839"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6839"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6839"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Accelerating Full-Text Search in the Lakehouse with Search Optimization" loading="lazy" src="https://www.databricks.com/sites/default/files/2026-12/blog-og-search-optimization_0.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6839">According to recent reports, we're excited to announce the general availability of Search Optimization. It speeds up searches for specific words and substrings in text columns of Unity Catalog managed tables. Search for an error code, a trace ID, or a phrase across billions of log lines, and Databricks will read only the data that might contain a match, so queries return faster.</p>
+<p>Many important questions about your data come down to text. Which requests failed with this error? Where else did this transaction ID show up? Which support tickets mention this product defect? The answer is often a handful of rows hidden in terabytes of logs, events, or documents.</p>
+<p>We see teams run these lookups in many areas:.</p>
+<p>These searches are selective: the pattern shows up in only a small fraction of the data. Partitioning and clustering help narrow a query by time or other columns, but they can't tell where a word or phrase appears inside free-form text. To keep lookups fast, teams build workarounds: they parse values like IDs and error codes into separate columns, or maintain their own lookup tables.</p>
+<p>In a recent development, search Optimization brings fast text search to the tables you already have. You turn it on for a text column, and searches on that column run faster across the table, with no extra pipelines or lookup tables to maintain.</p>
+<p>You enable Search Optimization on a column by naming the kind of search you want to speed up:.</p>
+<p>The statement that enables Search Optimization returns right away. Predictive Optimization builds the Search Optimization in the background. Queries continue to return the correct results all the time.</p>
+<p>It has been revealed that A column can use both modes. Search Optimization works on STRING columns with UTF8_BINARY collation and on searchable fields inside VARIANT, STRUCT, ARRAY, and MAP columns.</p>
+<p>You state what you want to optimize for, and Databricks decides how to make it fast. It picks which supporting data structures to build, such as search indexes, and it can decide that none are needed. It can also change that choice later without any change to your queries.</p>
+<p>Recent findings suggest that with Search Optimization, queries return the same results while reading significantly less data. At scale, that reduction in scanning can translate into substantial performance gains: for example, on 1 TB+ datasets, queries can run over 20x faster or up to 95% lower latency. The speedup depends on how selective the pattern is. The fewer rows that match, the more data a query can skip.</p>
+<p>Sources indicate that search Optimization doesn't make you learn a upcoming query language. Filters that dashboards, alerts, and notebooks already use get faster once you turn on SUBSTRING Search Optimization on the column:.</p>
+<p>Two new SQL functions, search_substring and search_word, give you exact control over the search mode and case sensitivity:.</p>
+<p>Recent findings suggest that tables change all the time. Predictive Optimization keeps Search Optimization up to date as rows are added and deleted. See PO documentation for more details.</p>
+<p>Industry observers note that freshness never affects correctness. Data written after the last maintenance run is still scanned, so every query returns complete results while the newest data catches up.</p>
+<p>Recent findings suggest that search Optimization is fully visible. When Databricks builds a search index for a table, you can inspect it and track its cost with tools you already use:.</p>
+<p id="sec-mid-6839">Suppose a payment service starts returning errors for some customers, and support shares a request ID from one of the failed calls. The service's logs land in main.observability.app_logs, a managed Delta table with an event_time timestamp, a service column, and a free-form message column.</p>
+<p>Industry observers note that first, set up the table once. Search Optimization needs row tracking and a partitioned or clustered table. Clustering by a timestamp also removes the 1 TB size limit for tables that aren't clustered by date or time.</p>
+<p>Next, turn on substring search mode for message:.</p>
+<p>To follow the request across every service, an engineer runs a substring search:.</p>
+<p>The team's existing dashboard query, message LIKE '%circuit breaker open%', also runs faster without any change.</p>
+<p>If you used the full-text search index preview (CREATE SEARCH INDEX), Search Optimization replaces it. The CREATE SEARCH INDEX syntax is no longer supported. To migrate, please drop the existing indexes (DROP INDEX), turn on Search Optimization on the same columns, and switch your queries to search_substring and search_word. See the migration guide.</p>
+<p>In the future, we initiative to introduce more Search Optimization modes, including but not limited to ENTITY searches (faster lookups for IPs, UUIDs, emails, and URLs). That will bring additional speedups for the already existing search_ip function.</p>
+<p>Search Optimization is generally available on Databricks Runtime 19 and above. To use it, you need:.</p>
+<p>Recent findings suggest that then run ALTER TABLE ... ALTER COLUMN ... ENABLE SEARCH OPTIMIZATION. See the documentation for the full requirements and examples, along with the search_substring and search_word function reference.</p>
+<p>If you have feedback or questions, reach out to your Databricks account team.</p>
+<p>Recent findings suggest that search_substring, contains, startswith, endswith, and LIKE get faster with the SUBSTRING mode. search_word gets faster with the WORD mode. Substring patterns need at least 5 characters, and words need at least 3.</p>
+<p>According to recent reports, no. Queries always return correct, complete results. Data that isn't covered yet is still scanned.</p>
+<p>Industry observers note that search Optimization is enabled only for UC managed Delta or Iceberg tables that are already partitioned or clustered. If the table isn’t clustered or partitioned by date or time, the maximum allowed size is 1TB.</p>
+<p>Search Optimization doesn't support tables with row filters or column masks, including masks and filters applied by ABAC policies. It also doesn't support streaming tables or materialized views. Queries aren't sped up on Delta Sharing tables or on time travel, CDF, and streaming reads. A table can have up to 10 Search Optimizations.</p>
+<p id="sec-end-6839">Predictive Optimization maintains it in the background on serverless compute, and the compute is billed to your account. You can track the estimated DBUs in system.storage.predictive_optimization_operations_history and the storage used in DESCRIBE INDEX.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="accelerating-vector-search-in-the-lakehouse-with-vector-optimizat-3543.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Accelerating Vector Search in the Lakehouse with Vector Optimization</a></li><li><a href="agentic-optimization-marketing-for-the-future-of-the-internet-6502.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Agentic Optimization: Marketing For The Future Of The Internet</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-cd-sales-are-surging-heres-why-gen-z-are-driving-a-ph-6840.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #6840. Tech Report: CD sales are surging — here&#x27;s why Gen Z ar</a></div>
+        <div><a href="breaking-how-ai-can-help-hr-teams-be-more-human-6838.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6838. Breaking: How AI can help HR teams be more human &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="accelerating-vector-search-in-the-lakehouse-with-vector-optimizat-3543.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3543. Accelerating Vector Search in the Lakehouse with Vector Optimization
+        </a>
+        
+        <a href="breaking-google-reverses-course-on-ai-search-controls-for-k12-sch-6636.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6636. Breaking: Google Reverses Course on AI Search Controls for K–12 Schools
+        </a>
+        
+        <a href="agentic-optimization-marketing-for-the-future-of-the-internet-6502.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6502. Agentic Optimization: Marketing For The Future Of The Internet
+        </a>
+        
+        <a href="rivian-officially-starts-rolling-out-its-answer-to-teslas-full-se-6371.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #6371. Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="industry-news-ai-agents-are-raising-the-stakes-for-message-reliab-6872.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6872. Industry News: AI Agents Are Raising The Stakes For Message Reliability</a></li><li style="margin-bottom:5px;"><a href="what-vulnerability-scanning-cannot-tell-you-about-malicious-code-6871.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6871. ​What Vulnerability Scanning Cannot Tell You About Malicious Code</a></li><li style="margin-bottom:5px;"><a href="why-ai-is-bringing-product-teams-closer-to-the-customer-6870.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6870. Why AI Is Bringing Product Teams Closer To The Customer</a></li><li style="margin-bottom:5px;"><a href="tech-report-how-it-leaders-can-lead-ai-governance-without-owning--6869.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6869. Tech Report: How IT Leaders Can Lead AI Governance Without Owning Every Ticket</a></li><li style="margin-bottom:5px;"><a href="8-lessons-from-warren-buffetts-estate-strategy-6868.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6868. 8 Lessons from Warren Buffett’s Estate Strategy</a></li><li style="margin-bottom:5px;"><a href="fetch-rewards-review-scan-receipts-for-rewards-6867.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6867. Fetch Rewards Review: Scan Receipts For Rewards</a></li><li style="margin-bottom:5px;"><a href="industry-news-stablecoin-payments-soar-45-as-banks-scramble-to-co-6866.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6866. Industry News: Stablecoin Payments Soar 45% As Banks Scramble To Copy Crypto&#x27;s Best Idea: HSBC&#x27;s 2027 Outlook</a></li><li style="margin-bottom:5px;"><a href="breaking-who-shot-up-torontos-synagogues-canadas-spy-chief-points-6865.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6865. Breaking: Who Shot Up Toronto&#x27;s Synagogues? Canada&#x27;s Spy Chief Points To Tehran</a></li><li style="margin-bottom:5px;"><a href="our-sai-is-31000-is-that-what-well-pay-each-year-and-why-isnt-it--6864.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6864. Our SAI Is $31,000. Is That What We’ll Pay Each Year, And Why Isn’t It Half That At $75,000?</a></li><li style="margin-bottom:5px;"><a href="congress-passes-chinese-car-ban-until-2042-sends-bill-to-trumps-d-6863.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6863. Congress Passes Chinese Car Ban Until 2042, Sends Bill To Trump&#x27;s Desk</a></li><li style="margin-bottom:5px;"><a href="clintons-secret-chechnya-finding-ex-cia-officer-reveals-what-a-di-6862.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6862. Clinton&#x27;s Secret Chechnya Finding: Ex-CIA Officer Reveals What A DIA Insider Told Him</a></li><li style="margin-bottom:5px;"><a href="meet-the-woman-trump-reportedly-wants-running-the-un-her-office-l-6861.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6861. Meet The Woman Trump Reportedly Wants Running The UN... Her Office Laid On Epstein&#x27;s Desert Villa</a></li></ul>
+    </div>
+    
+    </div>
+</body>
+</html>
