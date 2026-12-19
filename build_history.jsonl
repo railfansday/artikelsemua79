@@ -33,3 +33,4 @@
 {"timestamp": "2026-12-18T17:13:56.807874", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 144, "duplicates": 1382, "total_db_articles": 7016, "stopped_early_by_time_budget": false}
 {"timestamp": "2026-12-18T21:35:55.284946", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 86, "duplicates": 1442, "total_db_articles": 7102, "stopped_early_by_time_budget": false}
 {"timestamp": "2026-12-19T03:07:19.597938", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 60, "duplicates": 1470, "total_db_articles": 7162, "stopped_early_by_time_budget": false}
+{"timestamp": "2026-12-19T11:23:21.395559", "batch_start": 1, "batch_end": 353, "total_feeds": 353, "new_articles": 36, "duplicates": 1496, "total_db_articles": 7198, "stopped_early_by_time_budget": false}
